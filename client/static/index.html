@@ -7,6 +7,7 @@
 <script type='text/javascript' src='/static/htic-2.0.2.min.js'></script>
 <script type='text/javascript' src='/static/hticExt1.js'></script>
 <script type='text/javascript' src='/static/hbup.min.js'></script>
+<script type='text/javascript' src='/static/frostp-1.1.0.min.js'></script>
 <meta charset='UTF-8' />
 <meta name='viewport' content='width=device-width, initial-scale=1.0' />
 <link rel='icon' type='image/png' sizes='128x128' href='/static/favicon-128x128.png' />
@@ -57,6 +58,11 @@
 
   <a href='/taggedid/17x1.html' class='dipper_galery_link'>
      <div class='arrow_box_dipper_galery'>
+         
+            <object type='image/svg+xml' data='/static/ornaments/summer2026.svg'></object>
+
+
+
          
             <object type='image/svg+xml' data='/static/thumbnails/must_be_together/mischievousBirdsSong.svg'></object>
 
@@ -153,11 +159,6 @@
 
 
          
-            <img src='/static/thumbnails/20161006_001.jpg' />
-
-
-
-         
       </div>
   </a>
 
@@ -177,7 +178,10 @@
     <img src='/static/siteMirror.svg' alt='github.io' class='top_siteMirror' style='left:24em' title='зеркало сайта на github.io / site mirror on github.io' />
 </a>
 
-
+<div style='display:none;'>
+  <img src='/static/main_page_top2026NY.png' />
+  <img src='/static/main_page_top2027NY.png' />
+</div>
 
 <div align='center'>
 <div style='max-width:126em;background-color: white;'>
@@ -195,6 +199,14 @@
     
   </div>
   
+  <div id='frosttpl' style='display:none;'>
+    <div style='display:inline-block;width: 100%;margin-left: -100%;position: relative; background-image: url(/static/ornaments/frostbgtotal2.png);background-size: 100% 100%;background-repeat: no-repeat;animation-name: frost3;animation-duration: 300s;background-position: center;'>
+  <canvas style='width:100%;'></canvas>
+</div>
+<canvas id='frostTop' style='margin-left:-100%;position:relative;padding:0px;width:100%;'>
+</canvas>
+
+  </div>
   <div id='display1shot' style='width:100%;'>
   </div>
   
@@ -252,7 +264,27 @@
   
   <div style='display: flow-root;'>
     <div class='first_post_h'>
-       
+      
+      
+      <p><b>19-12-2026</b></p>
+      
+<div class='post_text_ru'>
+  <p>
+    <span style='display:inline-block;width:2em;'></span>
+Я нарядил сайт в новогодние украшения. 
+    Морозные узоры это мой прошлогодний JS скрипт.
+  </p>
+
+</div>
+
+<div class='post_text_en'>
+  <p>
+    <span style='display:inline-block;width:2em;'></span>
+I have put up New Year's decorations.
+    The frost patterns are done with my JS script from last year.
+  </p>
+</div>
+
       
       
     </div>
@@ -317,7 +349,7 @@ Great banded grayling takes a ride on me.
   
   
 
-<img src='/static/ornaments/main_page_axis.svg' class='main_page_time_axis' />
+<img src='/static/ornaments/main_page_time_axisNY.svg' class='main_page_time_axis' />
 
 
 
@@ -800,9 +832,9 @@ I decided that post 172 would benefit from a video that I wasn't able to include
 
 <div class='bottom'>
 
-<img src='/static/ornaments/archivePageL.svg' alt='archive' align='top' style='display:inline-block;position:relative;top:-1em;height:4em;' title='в архив / to archive' />
 <span style>
   
+  <img src='/static/ornaments/archivePageL.svg' alt='archive' style='display:inline-block;position:relative;height:4em;top:-0.4em;vertical-align:middle;' title='в архив / to archive' />
   <a href='/archive_latest_first1.html' class='archive_button' align='left'>
     Архив / Archive
   </a> 
@@ -810,8 +842,38 @@ I decided that post 172 would benefit from a video that I wasn't able to include
 </span>
 
 <span class='top_r'>
-  <a href='/pages/page_contact_me.html' align='right'>Связаться со мной / Contact me</a>
+  <div><a href='/taggedid/17x1.html'>Почерпная / Dipper section</a></div>
+  <div><a href='/pages/page_contact_me.html'>Связаться со мной / Contact me</a></div>
+  <div><a href='/rss.xml' download class='hostBasedPick' align='right'>
+          <img src='/static/ornaments/rss.svg' alt='rss' style='height:1em;display:inline-block;' title='rss' />
+          RSS
+          </a>
+        <a href='/rss/neocities.xml' download class='hostBasedPick' style='display:none;'>
+  hokum.neocities.org
+</a>
+
+        <a href='/rss/nekoweb.xml' download class='hostBasedPick' style='display:none;'>
+  neverparrot.nekoweb.org
+</a>
+
+        <a href='/rss/githubio.xml' download class='hostBasedPick' style='display:none;'>
+  neverparrot.github.io
+</a>
+
+  </div>
 </span>
+
+</div>
+
+<div dir='rtl' style='width: 100%;height:15em;overflow: hidden;'>
+
+<img src='/static/dancingLori.gif' style='display:inline-block;height:10em;top: 2.36em;position: relative;right: 10em;margin-right: -10em;' />
+
+<a href='https://neverparrot.github.io/' style='background-color: blue;color: white;padding-left: 1em;padding-right: 1em;padding-top: 0.8em;padding-bottom: 0.8em;line-height: 3em;font-family: monospace;margin-right: 1em;margin-left: -1em'>noecities.github.io</a>
+
+<a href='https://hokum.neocities.org/' style='background-color: blue;color: white;padding-left: 1em;padding-right: 1em;padding-top: 0.8em;padding-bottom: 0.8em;line-height: 3em;font-family: monospace;margin-right: 1em;margin-left: -1em'>hokum.neocities.org</a>
+<a href='https://neverparrot.nekoweb.org/' style='background-color: blue;color: white;padding-left: 1em;padding-right: 1em;padding-top: 0.8em;padding-bottom: 0.8em;line-height: 3em;font-family: monospace;margin-right: 1em;margin-left: -1em'>neocities.nekoweb.org</a>
+
 
 </div>
 
@@ -1213,7 +1275,7 @@ on click left arrow.
 </p>
 
 
-</div></div></data><data value='next'><param value='id224id31' /></data></data><data value='id267id265'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id266id252</data><data value='data'>id264id38</data></data></data><data value='id273id271'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id272id31</data><data value='data'>id270id38</data></data></data><data value='id287id275'><data value='option'><div></div></data><data value='content'><div></div></data><data value='next'><param value='id277id278' /></data><data value='autoContinue'>100</data><data value='runCode'>set_main_nailed_stuff_1shot("");</data></data><data value='id277id278'><data value='option'><div></div></data><data value='content'><p class='text-ru' style='margin-right:2em;display:inline;'>У меня есть:</p><p class='text-en' style='display:inline;'>Checkitout:</p></data><data value='next'><param value='id293id90' /><param value='id298id693' /></data><data value='autoContinue'>100</data><data value='runCode'>set_float_main_nailed_stuff_width("");</data></data><data value='id279id280'><data value='option'><div></div></data><data value='content'><div class='commonText'></div></data><data value='next'><param value='id282id151' /></data><data value='autoContinue'>0</data></data><data value='id292id290'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id291id351</data><data value='data'>id289id38</data></data></data><data value='id304id302'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id303id357</data><data value='data'>id301id38</data></data></data><data value='id15id31'><data value='option'><div class='option'>
+</div></div></data><data value='next'><param value='id224id31' /></data></data><data value='id267id265'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id266id252</data><data value='data'>id264id38</data></data></data><data value='id273id271'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id272id31</data><data value='data'>id270id38</data></data></data><data value='id287id275'><data value='option'><div></div></data><data value='content'><div></div></data><data value='next'><param value='id277id278' /></data><data value='autoContinue'>100</data><data value='runCode'>set_main_nailed_stuff_1shot("");</data></data><data value='id277id278'><data value='option'><div></div></data><data value='content'><p class='text-ru' style='margin-right:2em;display:inline;'>У меня есть:</p><p class='text-en' style='display:inline;'>Checkitout:</p></data><data value='next'><param value='id293id90' /><param value='id298id693' /></data><data value='autoContinue'>100</data><data value='runCode'>set_float_main_nailed_stuff_width("");frostp();</data></data><data value='id279id280'><data value='option'><div></div></data><data value='content'><div class='commonText'></div></data><data value='next'><param value='id282id151' /></data><data value='autoContinue'>0</data></data><data value='id292id290'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id291id351</data><data value='data'>id289id38</data></data></data><data value='id304id302'><data value='option'><div></div></data><data value='content'></data><data value='next'></data><data value='buildFromTemplate'><data value='data'>id303id357</data><data value='data'>id301id38</data></data></data><data value='id15id31'><data value='option'><div class='option'>
 
 <div style='display: inline-block;'>
 <p class='option-ru'>Картинки</p>
@@ -3092,9 +3154,82 @@ function confirmGoToGithubioMirror(dstConfirmGoToMirror){
 
 <script>
 
+function frostp() {
+  try {
+    const refImgNode = document.getElementById("display1shot").getElementsByTagName("img")[0];
+    const w = refImgNode.naturalWidth;
+    const h = refImgNode.naturalHeight;
+    const es = document.getElementById("frosttpl").children;
+    
+    es[0].children[0].width = w;
+    es[0].children[0].height = h;
+    es[1].width = w;
+    es[1].height = h;
+    
+    refImgNode.parentElement.appendChild(es[0]);
+    refImgNode.parentElement.appendChild(es[0]);
+
+  } catch(e) {
+    console.log(e);
+  }
+  
+  var S = PSFROSTP.FrostPatterns;
+  S.frostP("frostTop")(0)(0.01).apply();
+}
+
+
+function nytopSet() {
+  try {
+    const date = new Date(Date.now());
+    const arow_box = document.getElementsByClassName("arrow_box")[0];
+    arow_box.style.backgroundImage = 'url("/static/main_page_top' 
+      + date.getFullYear() 
+      + 'NY.png")';
+  } catch(e) {
+    console.log(e);
+  }
+}
+
+function nytopSet1() {
+  try {
+    const arow_box = document.getElementsByClassName("arrow_box")[0];
+    arow_box.style.backgroundImage = 'url("/static/main_page_top2027NY.png")';
+    console.log("С новым годом!");
+  } catch(e) {
+    console.log(e);
+  }
+}
+
+function nyearTop() {
+
+  try {
+    nytopSet();
+    
+    const now = new Date(Date.now());
+    //const now = new      Date(2026, 11, 31, 23, 59, 30, 0);
+    //const now = new      Date(2027,  0,  2,  0,  0,  1, 0);
+    const target = new   Date(2027,  0,  1,  0,  0,  1, 0);
+    var delay = target.getTime() - now.getTime();
+    if (delay < 0) delay = 0;
+    
+    setTimeout(nytopSet1, delay);
+    
+    
+  } catch(e) {
+    console.log(e);
+  }
+  
+}
+
+
+
+
+
+
 function autostart(n) {
   hbup();
   htic();
+  nyearTop();
 };
 
 window.addEventListener('load', autostart, false);
